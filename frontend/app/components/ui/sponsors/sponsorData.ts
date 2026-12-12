@@ -15,7 +15,7 @@ export const sponsors: Sponsor[] = [
   {
     name: "College of Southern Nevada",
     logo: "/images/sponsors/csn-t.png",
-    url: "https://www.csn.edu",
+    url: "https://www.csn.edu/education-and-training/workforce-development",
   },
   {
     name: "ElevenLabs",
