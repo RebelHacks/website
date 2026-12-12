@@ -17,6 +17,16 @@ export const sponsors: Sponsor[] = [
     logo: "/images/sponsors/csn-t.png",
     url: "https://www.csn.edu",
   },
+  {
+    name: "ElevenLabs",
+    logo: "/images/sponsors/elevenlabs.png",
+    url: "https://elevenlabs.io",
+  },
+  {
+    name: "UNLV Howard R. Hughes College of Engineering",
+    logo: "/images/sponsors/unlv-engineering.png",
+    url: "https://www.unlv.edu/engineering",
+  },
 ];
 
 // our campaign page on Rebel Raiser, UNLV's crowdfunding site
