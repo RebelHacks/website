@@ -15,7 +15,17 @@ export const sponsors: Sponsor[] = [
   {
     name: "College of Southern Nevada",
     logo: "/images/sponsors/csn-t.png",
-    url: "https://www.csn.edu",
+    url: "https://www.csn.edu/education-and-training/workforce-development",
+  },
+  {
+    name: "ElevenLabs",
+    logo: "/images/sponsors/elevenlabs.png",
+    url: "https://elevenlabs.io",
+  },
+  {
+    name: "UNLV Howard R. Hughes College of Engineering",
+    logo: "/images/sponsors/unlv-engineering.png",
+    url: "https://www.unlv.edu/engineering",
   },
 ];
 
