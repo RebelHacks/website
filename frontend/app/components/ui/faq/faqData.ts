@@ -56,4 +56,16 @@ export const faqQuestions: Question[] = [
     question: "Will there be food?",
     answer: "Yes! There's free food during the event.",
   },
+  {
+    question: "Are there travel stipends?",
+    answer: "Unfortunately, RebelHacks is not providing travel stipends to hackers or judges this year"
+  },
+  {
+    question: "Who can be a judge?",
+    answer: "If you have a Bachelor's degree or 2+ years of industry experience, you can apply to be a judge. Contact info@rebelhacks.com for more"
+  },
+  {
+    question: "Will there be remote judges?",
+    answer: "RebelHacks is not providing support for remote judges. All judges must be physically present at UNLV's campus on Sunday, February 21st."
+  }
 ];
