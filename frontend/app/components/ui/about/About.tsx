@@ -1,5 +1,7 @@
 import Section from "../section/Section";
 import Wordmark from "../wordmark/Wordmark";
+import OrganizersPreview from "../organizers/OrganizersPreview";
+import { organizations } from "../organizers/organizerData";
 import styles from "./about.module.css";
 
 // confirmed details only
@@ -10,7 +12,10 @@ const FACTS = [
   { label: "Who", value: "University students, any major" },
   { label: "Cost", value: "Free!" },
   { label: "Teams", value: "1 to 5 people" },
-  { label: "Hosted by", value: "SEC, CBC, GWC & LAVA" },
+  { label: "Hosted by", value: organizations
+    .map(({ acronym }) => acronym )
+    .join(", ")
+  },
 ];
 
 export default function About() {
@@ -53,6 +58,8 @@ export default function About() {
           </div>
         ))}
       </dl>
+
+      <OrganizersPreview />
     </Section>
   );
 }

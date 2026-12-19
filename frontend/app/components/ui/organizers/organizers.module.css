@@ -1,0 +1,48 @@
+.preview {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition: border-color var(--duration-quick) var(--ease-out);
+}
+.preview:hover, .preview:focus-visible { border-color: var(--color-red); }
+.previewHeader { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.heading { font-size: var(--step-1); font-weight: 800; line-height: 1.1; letter-spacing: -0.025em; }
+.previewHeader .description { margin-top: .5rem; }
+.description { color: var(--color-ink-soft); text-wrap: pretty; overflow-wrap: anywhere; }
+.arrow { color: var(--color-red); font-size: var(--step-2); line-height: 1; }
+.logoGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; list-style: none; }
+.logoItem { display: grid; justify-items: center; align-content: start; gap: .65rem; min-width: 0; font-weight: 700; text-align: center; overflow-wrap: anywhere; }
+.logo { position: relative; display: grid; place-items: center; width: min(100%, 10rem); aspect-ratio: 1; border: 1px solid var(--color-rule-soft); border-radius: var(--radius); background: var(--color-surface-muted); overflow: hidden; }
+.logoImage { object-fit: contain; padding: .85rem; }
+.initials { font-size: var(--step-1); font-weight: 800; color: var(--color-red); }
+.cta { border-top: 1px solid var(--color-rule-soft); padding-top: 1rem; color: var(--color-red); font-weight: 700; }
+
+/* Club-specific styles can override these tokens after approval. */
+.organization { --organization-accent: var(--color-red); --organization-surface: var(--color-surface); display: grid; gap: 1.5rem; min-width: 0; }
+.overview { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: clamp(1rem, 3vw, 2rem); padding: clamp(1.25rem, 4vw, 2.5rem); background-color: var(--organization-surface); }
+.details { display: grid; gap: .75rem; min-width: 0; }
+.subheading { font-size: var(--step-0); font-weight: 800; }
+.peopleGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.person { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding: clamp(1rem, 3vw, 2rem); text-align: center; min-width: 0; }
+.portrait { display: grid; place-items: center; width: min(100%, 8rem); height: auto; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--color-rule-soft); border-radius: 50%; background-color: var(--color-surface-muted); }
+.personName { font-size: var(--step-0); font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; }
+.role { color: var(--organization-accent); font-weight: 700; overflow-wrap: anywhere; }
+.statement { width: 100%; padding-top: 1rem; border-top: 1px solid var(--color-rule-soft); color: var(--color-ink-soft); font-style: italic; overflow-wrap: anywhere; }
+.socials { display: flex; flex-wrap: wrap; gap: .5rem 1rem; list-style: none; }
+.person .socials { justify-content: center; margin-top: auto; }
+.socialLink { display: inline-flex; min-height: 44px; align-items: center; color: var(--organization-accent); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.socialLink:hover { color: var(--color-ink); }
+@media (max-width: 760px) {
+  .overview { grid-template-columns: 1fr; }
+  .overview .logo { width: 8rem; }
+  .peopleGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) { .logoGrid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .peopleGrid { grid-template-columns: 1fr; } }
+/* Compensate for transparent padding in the SEC logo. */
+.logo[data-organization="sec"] .logoImage {
+  padding: 0;
+  transform: scale(1.15);
+}
