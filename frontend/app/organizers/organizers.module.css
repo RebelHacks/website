@@ -1,0 +1,8 @@
+.page { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); max-width: var(--page-width); margin-inline: auto; padding: 8rem var(--page-gutter) var(--section-space); }
+.intro { display: grid; gap: 1.25rem; }
+.title { font-size: var(--step-4); font-weight: 800; line-height: .95; letter-spacing: -.035em; }
+.lead { max-width: 42rem; font-size: var(--step--1); color: var(--color-ink-soft); text-wrap: pretty; }
+.back { width: fit-content; color: var(--color-red); font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
+.nav { display: flex; flex-wrap: wrap; gap: .75rem; }
+.navLink { display: inline-flex; align-items: center; min-height: 44px; padding: .65rem 1.25rem; border: 1px solid var(--color-rule-soft); border-radius: var(--radius); background-color: var(--color-surface); box-shadow: var(--shadow-small); font-weight: 700; }
+.navLink:hover { color: var(--color-red); border-color: var(--color-red); }
